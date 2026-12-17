@@ -1,0 +1,23 @@
+# Deny by default. Keep in sync with tools/release.py.
+*
+!/docs/
+!/npc_eval/
+!/npc_eval/scenarios/
+!/results/
+!/tests/
+!/tools/
+!/.gitignore
+!/README.md
+!/docs/README.ja.md
+!/docs/methods.md
+!/docs/usage.md
+!/npc_eval/__init__.py
+!/npc_eval/__main__.py
+!/npc_eval/client.py
+!/npc_eval/core.py
+!/npc_eval/pipeline.py
+!/npc_eval/scenarios/love.txt
+!/npc_eval/scenarios/quake.txt
+!/results/turn_means.csv
+!/tests/test_pipeline.py
+!/tools/release.py
